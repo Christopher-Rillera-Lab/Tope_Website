@@ -1,0 +1,151 @@
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+:root {
+    --navy: #002454;
+    --yellow: #FFCC00;
+    --light-yellow: #FFF1B8;
+    --white: #FFFFFF;
+}
+
+body {
+    background-color: var(--white);
+    color: var(--navy);
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: var(--navy);
+    padding: 1rem 2rem;
+}
+
+nav .logo {
+    color: var(--yellow);
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+}
+
+nav ul {
+    list-style: none;
+    margin-top: 0.5rem;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 1.2rem;
+}
+
+nav ul li a {
+    color: var(--white);
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: var(--yellow);
+}
+
+/* Content */
+main {
+    padding: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 3rem;
+    color: var(--navy);
+}
+
+h2 {
+    font-size: 2.2rem;
+    color: var(--yellow);
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.15);
+    margin-bottom: 1.5rem;
+}
+
+h3 {
+    margin: 1.5rem 0 0.5rem;
+    color: var(--navy);
+}
+
+.box {
+    border: 1px solid var(--navy);
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 6px;
+    background-color: rgba(0, 36, 84, 0.02);
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: var(--navy);
+    color: var(--yellow);
+    padding: 0.8rem 2rem;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    margin: 0.5rem 0;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #003377;
+}
+
+.service-btn {
+    display: block;
+    max-width: 350px;
+    margin: 0.7rem 0;
+}
+
+/* Media Section */
+.media-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.media-box {
+    flex: 1;
+    min-width: 250px;
+    background-color: var(--navy);
+    color: var(--yellow);
+    padding: 2.5rem;
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+/* Feedback Cards */
+.feedback {
+    background-color: var(--light-yellow);
+    border-left: 5px solid var(--yellow);
+    padding: 1.2rem;
+    margin: 1rem 0;
+    border-radius: 4px;
+}
+
+.feedback .author {
+    margin-top: 0.5rem;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 3rem;
+}
